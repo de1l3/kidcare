@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KidCare Co-parenting Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>KidCare Co-parenting Tracker</h1>
+    </header>
+    <main>
+        <form id="tracker-form">
+            <label for="parent-name">Parent's Name:</label>
+            <input type="text" id="parent-name" name="parent-name" required>
+            <label for="kid-name">Kid's Name:</label>
+            <input type="text" id="kid-name" name="kid-name" required>
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date" required>
+            <label for="activity">Activity:</label>
+            <input type="text" id="activity" name="activity" required>
+            <input type="submit" value="Submit">
+        </form>
+        <div id="tracker-results"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
